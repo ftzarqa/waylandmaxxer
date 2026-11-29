@@ -1,4 +1,4 @@
-<h1> # ⚡ @waylandmaxxer / Profile </h1>
+<h1> ⚡ @waylandmaxxer / Profile </h1>
 
 <table border="0" cellpadding="10" cellspacing="0" width="100%">
   <tr>
